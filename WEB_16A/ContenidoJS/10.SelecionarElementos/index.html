@@ -1,0 +1,69 @@
+<!-- Estructura de un proyecto nativo
+1. Estilos -> 1Archivo .css
+2. Scripts / JavaScript -> dist
+3. En la raiz del proyecto -> index.html
+4. archivo para las paginas -> subcategorias de las paginas se llama la carpeta como su funcionalidad
+    No hacer el dom tan pesado con multiplicidad de archivos
+    js si pueden haber varios
+    se crea carpeta assets para buenas practicas integrando recursos (mp3, imagenes, audios etc "elementos estaticos")
+    carpeta page para pag adicionales
+    others para otras cosas que no se puedan implementar dentro de cualquier categoria
+5. assets -> imágenes, fuetes, etc
+6. others -> para cualquier otro archivo que no se
+
+    -->
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Seleccion de Elementos en el DOM</title>
+    </head>
+    <body>
+        <main>
+            <header>
+                <h1>Seleccion de Elementos</h1>
+                <div class="Logo" img src="./assets/cat-g40cfe9c76_640.jpg" 
+                aria-label="Logo Coca-Cola">Logo</div>
+                <div>
+                    <nav class="menu" id="menu">
+                        <ul class="menu-loista">
+                            <li a href="">Principal</li>
+                            <li a href="">Gatos</li>
+                            <li a href="">Perros</li>
+                            <li a href="">Pajaritos</li>
+                        </ul>
+                    </nav>
+                </div>
+            </header>
+        </main>
+        <main>
+          <!--  section.seccion>article*3>h2+p-->
+            <section class="seccion">
+                <article class="art-cats">
+                    <h2>Gatos</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sunt reiciendis, beatae,
+                         adipisci maiores impedit quidem architecto odit tenetur quae sapiente voluptatibus! 
+                         Dolorem non voluptatum incidunt veritatis itaque cupiditate aut harum?</p>
+                </article>
+                <article class="art-dogs">
+                    <h2>Perros</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At pariatur libero voluptates autem 
+                        dignissimos dolorem mollitia, aliquam quia molestiae explicabo, asperiores illum beatae numquam,
+                         commodi quam atque esse necessitatibus a?</p>
+                </article>
+                <article class="art-birds">
+                    <h2>Pajaritos</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat doloribus, saepe consequatur autem 
+                        nisi aliquid obcaecati corrupti et cum dignissimos? Voluptatibus rerum quod incidunt vitae. Nihil 
+                        utem error vitae dolores.</p>
+                </article>
+            </section>
+        </main>
+        <footer>
+            <div>Derechos Reservaods</div>
+        </footer>
+        <script src="./js/main.js"></script>
+    </body>
+    </html>

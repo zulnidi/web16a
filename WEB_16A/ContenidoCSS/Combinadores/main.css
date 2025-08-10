@@ -1,0 +1,38 @@
+/* Selecionar por atributo*/
+
+[class]{
+    padding: 2%;
+    margin-right: 5%;
+}
+
+/*Combinar etiqueta con atributo*/
+
+a[href]{
+    color: blueviolet;
+    font-size: 22px;
+}
+
+/*Combinar etiqueta con sufijo*/
+
+a[href$=",com"]{
+    text-align: left;
+    color: aquamarine;
+    font-weight: bold;
+    font-size: 28px;
+}
+/*Combinar prefijo*/
+
+article[class^="art"]{
+    text-align: justify;
+    color: green;
+    font-size: 20px;
+    border: 1px solid black;
+}
+
+.secciones~ article{
+    background-color: lightblue;
+    padding: 2%;
+    margin: 1%;
+}
+
+/*Buscar mas combinadores*/

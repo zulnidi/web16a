@@ -1,0 +1,29 @@
+header{
+    background: rgb(148, 195, 214); /* este background hace que el header se destaque */
+    height: 95px; /* este height es para el tamaño del header */
+    width: 95%;  /* este width es para el tamaño del header */
+    margin: 20px auto;  /* este margin es para centrar el header */
+    text-align: center; /* este text-align es para centrar el texto en el header */
+    line-height: 100px; /* este line-height es para alinear verticalmente el texto en el header */
+    border-bottom: 1px dashed black; /* este border-bottom es para el borde INFERIOR del header */
+}
+
+body {
+  background: #caebf0;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+section{
+    background: #2a7682;
+}
+nav ul li{
+    float:left;
+    list-style: none;
+    margin:10px;
+}
+
+a {
+  color: rgb(110, 110, 252);
+  text-decoration: underline;
+}

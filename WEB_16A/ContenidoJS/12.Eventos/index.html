@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<br lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Eventos</title>
+</head>
+<br>
+    <h1 class="styleRed">Eventos en JavaScript</h1>
+    <p>Funciones o metodos son accones que se pueden realizar con cada uno de 
+        los alementos html, Las prpedades son valores de los elementos HTML 
+        que pueden ser asignados o modificados</p>
+        <p id="pregunta" class="parrafo" onmouseout="capturaMoveOut()">¿Está de acuerdo con la informacion anterior? SI O NO</p>
+        <p id="indicacion">Colocar respuesta en la caja de texto</p>
+        <input type="text" id="respuesta" name="respuesta" onkeyup="soltarTecla()" onkeypress="presionaTecla()" onkeydown="funcionInput()"><br><br>
+        <button id="confirmar" name="btnRespuesta" onclick="capturaClick()">Enviar Respuesta</button>
+        <button id =teclado>Presiona con una tecla</button>
+        <button ondblclick="capturaDobleClick()">Presiona diclick</button>
+        <script src="./dist/keyboard.js"></script>
+        <script src="./dist/mouse.js"></script>
+</body>
+</html>

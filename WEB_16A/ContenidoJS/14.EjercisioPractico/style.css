@@ -1,0 +1,47 @@
+*{
+    margin: 10px;
+    padding: 0px;
+    background: linear-gradient(to right,#000,#000fff);
+}
+
+body {
+    color: white;
+}
+
+header{
+    height: 95px;
+    width: 95%;
+    margin: 25px;
+    text-align: center;
+    color: white;
+   font-family: "Fira Sans", sans-serif;
+   font-weight: 300;
+   font-style: normal;
+}
+
+
+
+.container-fluid{
+       background-position: center;
+    padding: 5px;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 300px;
+    color: white;
+  font-family: "Fira Sans", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+#listaNotas{
+    color: azure;
+    border-bottom-color: antiquewhite;
+}
+
+
+footer{
+    background: black;
+    color: white;
+    text-align: center;
+    height: 50px;
+    line-height: 50px;
+}

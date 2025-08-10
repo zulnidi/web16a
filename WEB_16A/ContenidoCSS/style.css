@@ -1,0 +1,23 @@
+/*  Esto es un comentario*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* . por clase
+# por id
+* asterisco= universal 
+
+especificidad 
+estilos como tribuuto
+etquetas STYLE */
+.section1{
+    padding: 2%;
+    font-size: 18%;
+}
+.section1{
+    background-color: yellow;
+}
+.section1{
+    background-color: red;
+}
