@@ -6,7 +6,7 @@ const template = document.getElementById("template").content;
 // Obtener lista del pokemon
 async function obtenerListado() {
     try {
-        const response = await axios.get(`${BASE_URL}pokemon?limit=30`); 
+        const response = await axios.get(`${BASE_URL}pokemon?limit=5`); 
         return response.data.results;
     } catch (error) {
         console.error("Error al obtener Pokémon:", error);
